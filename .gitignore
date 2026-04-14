@@ -1,0 +1,65 @@
+# -----------------------------
+# Node (Frontend)
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+dist/
+build/
+.vite/
+
+.env
+.env.*
+
+# -----------------------------
+# Python (Backend)
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# -----------------------------
+# Alembic / migrations (optional)
+# -----------------------------
+# Uncomment ONLY if you don't want migrations in git
+# alembic/versions/
+
+# -----------------------------
+# Docker
+# -----------------------------
+*.log
+docker-compose.override.yml
+
+# -----------------------------
+# OS / Editor junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+# -----------------------------
+# Coverage / Testing
+# -----------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.swp
+*.swo
